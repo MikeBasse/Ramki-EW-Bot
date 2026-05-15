@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+bot_state/
+*.env
+bot_config.live_100usdt.json
+backtest_data/
+backtest_results/*.csv
+docx_extracted_*.txt

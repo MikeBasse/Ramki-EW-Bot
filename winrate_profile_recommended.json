@@ -1,0 +1,39 @@
+{
+  "profile_name": "setup_a_high_winrate_futures_recommended_v0_3",
+  "date": "2026-05-14",
+  "scope": "Mechanical Setup A proxy with reflex RSI-volume confirmation",
+  "market": "Binance USD-M futures",
+  "timeframe": "1h",
+  "recommended_defaults": {
+    "pivot_depth": 8,
+    "atr_period": 14,
+    "min_swing_atr": 0.75,
+    "min_wave_atr": 1.5,
+    "break_buffer_atr": 0.25,
+    "stop_buffer_atr": 0.1,
+    "wave2_retracement": 0.707,
+    "entry_rsi_margin_minimum": 0.0,
+    "entry_rsi_margin_strong": 3.0,
+    "entry_volume_ratio_minimum": 1.0,
+    "entry_volume_ratio_strong": 1.2,
+    "tp1_extension": 0.25,
+    "tp1_fraction": 0.5,
+    "breakeven_after_tp1": true,
+    "runner_target_extension": 1.618,
+    "entry_expiry_bars": 48,
+    "max_hold_bars": 168
+  },
+  "backtest_reference": {
+    "symbols": ["BTCUSDT", "ETHUSDT"],
+    "interval": "1h",
+    "start": "2024-01-01T00:00:00Z",
+    "end": "2026-05-14T00:00:00Z",
+    "baseline_tp1_runner_win_rate": 0.6770186335403726,
+    "baseline_tp1_runner_expectancy_r": 0.05588310264063448,
+    "rsi0_volume1_win_rate": 0.6577669902912622,
+    "rsi0_volume1_expectancy_r": 0.03275325234332272,
+    "rsi3_win_rate": 0.659846547314578,
+    "rsi3_expectancy_r": 0.05236596572104199
+  },
+  "warning": "The RSI-volume rule improves entry discipline more than raw expectancy. Use it to avoid weak reflex breaks, but validate with forward samples before increasing size."
+}

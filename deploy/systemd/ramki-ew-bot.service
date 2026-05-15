@@ -1,0 +1,23 @@
+[Unit]
+Description=Ramki Elliott Wave Binance Futures Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ramkibot
+Group=ramkibot
+WorkingDirectory=/opt/ramki-ew-bot
+EnvironmentFile=/etc/ramki-ew-bot.env
+ExecStart=/opt/ramki-ew-bot/.venv/bin/python -m trading_bot.bot --config /opt/ramki-ew-bot/bot_config.live_100usdt.json --loop
+Restart=always
+RestartSec=20
+TimeoutStopSec=30
+KillSignal=SIGINT
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/ramki-ew-bot/bot_state
+
+[Install]
+WantedBy=multi-user.target

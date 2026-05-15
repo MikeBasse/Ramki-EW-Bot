@@ -1,0 +1,34 @@
+{
+  "profile_name": "setup_a_binance_futures_recommended_v0_2",
+  "date": "2026-05-14",
+  "scope": "Mechanical Setup A proxy: Wave 2 pullback into Wave 3 on Binance USD-M futures",
+  "recommended_defaults": {
+    "pivot_depth": 8,
+    "atr_period": 14,
+    "min_swing_atr": 0.75,
+    "min_wave_atr": 1.5,
+    "break_buffer_atr": 0.25,
+    "stop_buffer_atr": 0.1,
+    "wave2_retracement": 0.707,
+    "wave3_target_extension": 1.618,
+    "entry_expiry_bars": 48,
+    "max_hold_bars": 168
+  },
+  "manual_context_levels": {
+    "early_entry_retracements": [0.5, 0.618],
+    "last_chance_retracement": 1.0,
+    "behavior_check_extensions": [1.0, 1.236],
+    "extension_ladder": [2.0, 2.618, 3.0]
+  },
+  "backtest_reference": {
+    "symbols": ["BTCUSDT", "ETHUSDT"],
+    "interval": "1h",
+    "start": "2024-01-01T00:00:00Z",
+    "end": "2026-05-14T00:00:00Z",
+    "expectancy_r": 0.09327670584178385,
+    "total_net_r": 35.258594808194296,
+    "win_rate": 0.24338624338624337,
+    "profit_factor": 1.1125493104671114
+  },
+  "warning": "These are research defaults from the first BTC/ETH test, not proof of a permanent edge. Revalidate with walk-forward and live micro-trade samples."
+}

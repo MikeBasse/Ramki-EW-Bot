@@ -1,0 +1,53 @@
+{
+  "mode": "paper",
+  "market": "futures",
+  "interval": "1h",
+  "symbols": ["BTCUSDT", "ETHUSDT"],
+  "data_source": "cache",
+  "data_dir": "backtest_data",
+  "state_dir": "bot_state",
+  "lookback_candles": 800,
+  "use_closed_candles_only": true,
+  "poll_seconds": 60,
+  "strategy": {
+    "pivot_depth": 8,
+    "atr_period": 14,
+    "min_swing_atr": 0.75,
+    "min_wave_atr": 1.5,
+    "break_buffer_atr": 0.25,
+    "stop_buffer_atr": 0.1,
+    "wave2_retracement": 0.707,
+    "entry_rsi_margin_minimum": 0.0,
+    "entry_volume_ratio_minimum": 1.0,
+    "entry_wave_volume_ratio_minimum": 0.0,
+    "target_mode": "partial_extension_runner",
+    "tp1_extension": 0.25,
+    "tp1_fraction": 0.5,
+    "breakeven_after_tp1": true,
+    "runner_target_extension": 1.618,
+    "entry_expiry_bars": 48,
+    "max_hold_bars": 168,
+    "allowed_sides": ["LONG", "SHORT"]
+  },
+  "risk": {
+    "paper_starting_equity_usdt": 1000.0,
+    "live_account_cap_usdt": 100.0,
+    "risk_per_trade_pct": 0.0025,
+    "max_notional_pct": 0.5,
+    "max_risk_overshoot_pct": 0.25,
+    "max_active_live_signals": 1,
+    "fee_rate": 0.0004,
+    "slippage_rate": 0.0002
+  },
+  "live": {
+    "enable_live_order_execution": false,
+    "require_manual_live_acknowledgement": "PAPER_ONLY",
+    "api_key_env": "BINANCE_API_KEY",
+    "api_secret_env": "BINANCE_API_SECRET",
+    "leverage": 2,
+    "margin_type": "ISOLATED",
+    "working_type": "MARK_PRICE",
+    "price_protect": false,
+    "configure_margin_and_leverage": true
+  }
+}
